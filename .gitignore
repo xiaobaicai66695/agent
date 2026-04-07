@@ -1,0 +1,22 @@
+# Binary
+eino-agent.exe
+*.exe
+
+# Data directory (persistent, do not commit)
+data/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
+*.test
+coverage.out
